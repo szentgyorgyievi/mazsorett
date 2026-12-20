@@ -157,15 +157,15 @@
 
     <div class="stage-card">
       <div class="media-box">
-        <video id="videoEl" controls loop playsinline preload="auto" poster="Aliz_Mazsorett_Sztar.gif">
-          <source src="Aliz_Mazsorett_Sztar_ZENEVEL.mp4" type="video/mp4" />
+        <video id="videoEl" controls loop playsinline preload="auto" poster="Aliz_Mazsorett_Sztar.gif?v=2">
+          <source src="Aliz_Mazsorett_Sztar_ZENEVEL_vegleges.mp4" type="video/mp4" />
         </video>
-        <img id="gifEl" class="hidden" src="Aliz_Mazsorett_Sztar.gif" alt="Alíz – Mazsorett Sztár GIF" />
+        <img id="gifEl" class="hidden" src="Aliz_Mazsorett_Sztar.gif?v=2" alt="Alíz – Mazsorett Sztár GIF" />
       </div>
 
       <div class="actions">
-        <a class="btn btn-primary" id="dlBtn" href="Aliz_Mazsorett_Sztar_ZENEVEL.mp4" download>⬇ Letöltés</a>
-        <a class="btn btn-gold" id="openBtn" href="Aliz_Mazsorett_Sztar_ZENEVEL.mp4" target="_blank">🔗 Megnyitás külön lapon</a>
+        <a class="btn btn-primary" id="dlBtn" href="Aliz_Mazsorett_Sztar_ZENEVEL_vegleges.mp4" download>⬇ Letöltés</a>
+        <a class="btn btn-gold" id="openBtn" href="Aliz_Mazsorett_Sztar_ZENEVEL_vegleges.mp4" target="_blank">🔗 Megnyitás külön lapon</a>
       </div>
     </div>
 
@@ -188,16 +188,16 @@
       if (mode === 'video') {
         v.classList.remove('hidden');
         g.classList.add('hidden');
-        dl.href = 'Aliz_Mazsorett_Sztar_ZENEVEL.mp4';
-        op.href = 'Aliz_Mazsorett_Sztar_ZENEVEL.mp4';
+        dl.href = 'Aliz_Mazsorett_Sztar_ZENEVEL_vegleges.mp4';
+        op.href = 'Aliz_Mazsorett_Sztar_ZENEVEL_vegleges.mp4';
       } else {
         v.pause();
         v.classList.add('hidden');
         g.classList.remove('hidden');
-        const src = mode === 'gif' ? 'Aliz_Mazsorett_Sztar.gif' : 'Aliz_Mazsorett_Sztar_mobil.gif';
+        const src = mode === 'gif' ? 'Aliz_Mazsorett_Sztar.gif?v=2' : 'Aliz_Mazsorett_Sztar_mobil.gif?v=2';
         g.src = src;
-        dl.href = src;
-        op.href = src;
+        dl.href = mode === 'gif' ? 'Aliz_Mazsorett_Sztar.gif' : 'Aliz_Mazsorett_Sztar_mobil.gif';
+        op.href = dl.href;
       }
     }
   </script>
