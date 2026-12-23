@@ -3,16 +3,17 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Alíz ★ Mazsorett Sztár ★</title>
-  <meta property="og:title" content="Alíz ★ Mazsorett Sztár ★" />
-  <meta property="og:description" content="Színes mazsorett felvonulás Alízzal – zenés videó és animált GIF!" />
-  <meta property="og:image" content="Aliz_Mazsorett_Sztar.gif" />
+  <title>Alíz ★ Karibi Karnevál &amp; Mazsorett Sztár ★</title>
+  <meta property="og:title" content="Alíz ★ Karibi Karnevál Sztár ★" />
+  <meta property="og:description" content="4 jelenetes Karibi Karnevál Show Alízzal – zenés videó tűzijátékkal és animált GIF!" />
+  <meta property="og:image" content="Aliz_Karibi_Karneval_mobil.gif" />
   <style>
     :root {
       --bg1: #0b1636;
-      --bg2: #17347a;
-      --gold: #f5c84c;
-      --gold-soft: #ffeaa0;
+      --bg2: #0f4c70;
+      --bg3: #571b72;
+      --gold: #ffd44d;
+      --gold-soft: #fff0ad;
       --card: rgba(255, 255, 255, 0.97);
     }
     * { box-sizing: border-box; }
@@ -20,7 +21,7 @@
       margin: 0;
       min-height: 100vh;
       font-family: "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif;
-      background: radial-gradient(circle at top, #2753b8 0%, var(--bg2) 45%, var(--bg1) 100%);
+      background: linear-gradient(155deg, var(--bg1) 0%, var(--bg2) 48%, var(--bg3) 100%);
       color: #fff;
       display: flex;
       flex-direction: column;
@@ -30,38 +31,38 @@
     }
     .container {
       width: 100%;
-      max-width: 500px;
+      max-width: 520px;
       text-align: center;
     }
     .badge {
       display: inline-block;
-      background: rgba(245, 200, 76, 0.18);
+      background: linear-gradient(90deg, rgba(255,74,141,0.32), rgba(255,212,77,0.28));
       border: 1.5px solid var(--gold);
       color: var(--gold-soft);
-      padding: 5px 14px;
+      padding: 5px 15px;
       border-radius: 999px;
       font-size: 0.82rem;
-      font-weight: 700;
+      font-weight: 800;
       letter-spacing: 0.05em;
       margin-bottom: 10px;
     }
     h1 {
       margin: 0 0 6px;
       font-family: Georgia, "Times New Roman", serif;
-      font-size: clamp(1.7rem, 5vw, 2.3rem);
+      font-size: clamp(1.7rem, 5vw, 2.35rem);
       color: #fff8dc;
-      text-shadow: 0 2px 12px rgba(0, 0, 0, 0.4);
+      text-shadow: 0 2px 12px rgba(0, 0, 0, 0.42);
     }
     .subtitle {
       margin: 0 0 16px;
       font-size: 0.95rem;
-      color: #dbe8ff;
-      line-height: 1.45;
+      color: #dff4ff;
+      line-height: 1.48;
     }
     .tabs {
       display: inline-flex;
-      background: rgba(255, 255, 255, 0.12);
-      border: 1px solid rgba(255, 255, 255, 0.24);
+      background: rgba(255, 255, 255, 0.13);
+      border: 1px solid rgba(255, 255, 255, 0.25);
       border-radius: 999px;
       padding: 4px;
       gap: 4px;
@@ -72,11 +73,11 @@
     .tab-btn {
       border: none;
       background: transparent;
-      color: #e6f0ff;
-      padding: 8px 15px;
+      color: #eaf6ff;
+      padding: 8px 14px;
       border-radius: 999px;
       font-weight: 700;
-      font-size: 0.88rem;
+      font-size: 0.86rem;
       cursor: pointer;
       transition: all 0.2s ease;
     }
@@ -89,8 +90,8 @@
       background: var(--card);
       border-radius: 20px;
       padding: 12px;
-      border: 2.5px solid rgba(245, 200, 76, 0.7);
-      box-shadow: 0 18px 46px rgba(0, 0, 0, 0.42);
+      border: 2.5px solid rgba(255, 212, 77, 0.78);
+      box-shadow: 0 18px 46px rgba(0, 0, 0, 0.45);
     }
     .media-box {
       background: #0d1a3a;
@@ -108,10 +109,16 @@
       display: block;
     }
     .hidden { display: none !important; }
+    .caption {
+      margin: 10px 4px 2px;
+      font-size: 0.88rem;
+      color: #364766;
+      font-weight: 600;
+    }
     .actions {
       display: flex;
       gap: 10px;
-      margin-top: 12px;
+      margin-top: 10px;
       flex-wrap: wrap;
     }
     .btn {
@@ -127,7 +134,7 @@
     }
     .btn:hover { transform: translateY(-1px); opacity: 0.95; }
     .btn-primary {
-      background: linear-gradient(135deg, #1b4fc4, #2f70f0);
+      background: linear-gradient(135deg, #ff3e83, #ff9926);
       color: #fff;
     }
     .btn-gold {
@@ -138,34 +145,37 @@
     .note {
       margin-top: 14px;
       font-size: 0.84rem;
-      color: #c7dcff;
+      color: #cfe8ff;
       line-height: 1.5;
     }
   </style>
 </head>
 <body>
   <div class="container">
-    <div class="badge">★ SZÍNES MAZSORETT KAVALKÁD ★</div>
-    <h1>Alíz – Mazsorett Sztár</h1>
-    <p class="subtitle">Kattints a lejátszásra a vidám mazsorett induló zenéhez, vagy válts az animált GIF nézetre!</p>
+    <div class="badge">★ KARIBI KARNEVÁL SHOW ★</div>
+    <h1>Alíz – A Karnevál Sztárja</h1>
+    <p class="subtitle">Indítsd el a videót a pörgős karibi zenéhez és a tűzijátékos fináléhoz, vagy válts az animált GIF és a klasszikus indulós verzióra!</p>
 
     <div class="tabs" role="tablist">
-      <button class="tab-btn active" id="tabVideo" onclick="showTab('video')">🎵 Zenés Videó</button>
-      <button class="tab-btn" id="tabGif" onclick="showTab('gif')">✨ Animált GIF</button>
-      <button class="tab-btn" id="tabMobil" onclick="showTab('mobil')">📱 Könnyű Chat GIF</button>
+      <button class="tab-btn active" id="tabCarib" onclick="showTab('carib')">🌴 Karibi Show (Zenével)</button>
+      <button class="tab-btn" id="tabCaribGif" onclick="showTab('caribGif')">✨ Karibi GIF</button>
+      <button class="tab-btn" id="tabClassic" onclick="showTab('classic')">🥁 Klasszikus Induló</button>
+      <button class="tab-btn" id="tabClassicGif" onclick="showTab('classicGif')">📱 Klasszikus GIF</button>
     </div>
 
     <div class="stage-card">
       <div class="media-box">
-        <video id="videoEl" controls loop playsinline preload="auto" poster="Aliz_Mazsorett_Sztar.gif?v=3">
-          <source src="Aliz_Mazsorett_Sztar_ZENEVEL_vegleges.mp4?v=3" type="video/mp4" />
+        <video id="videoEl" controls loop playsinline preload="auto" poster="Aliz_Karibi_Karneval_mobil.gif?v=1">
+          <source id="videoSrc" src="Aliz_Karibi_Karneval_SHOW_vegleges.mp4" type="video/mp4" />
         </video>
-        <img id="gifEl" class="hidden" src="Aliz_Mazsorett_Sztar.gif?v=3" alt="Alíz – Mazsorett Sztár GIF" />
+        <img id="gifEl" class="hidden" src="Aliz_Karibi_Karneval_mobil.gif?v=1" alt="Alíz – Karibi Karnevál Sztár GIF" />
       </div>
 
+      <div class="caption" id="captionEl">🌴 4 jelenetes Karibi Karnevál Show – Steelpan &amp; Szamba zenével (20 mp, HD)</div>
+
       <div class="actions">
-        <a class="btn btn-primary" id="dlBtn" href="Aliz_Mazsorett_Sztar_ZENEVEL_vegleges.mp4" download>⬇ Letöltés</a>
-        <a class="btn btn-gold" id="openBtn" href="Aliz_Mazsorett_Sztar_ZENEVEL_vegleges.mp4" target="_blank">🔗 Megnyitás külön lapon</a>
+        <a class="btn btn-primary" id="dlBtn" href="Aliz_Karibi_Karneval_SHOW_vegleges.mp4" download>⬇ Letöltés</a>
+        <a class="btn btn-gold" id="openBtn" href="Aliz_Karibi_Karneval_SHOW_vegleges.mp4" target="_blank">🔗 Megnyitás külön lapon</a>
       </div>
     </div>
 
@@ -176,28 +186,59 @@
 
   <script>
     function showTab(mode) {
-      document.getElementById('tabVideo').classList.toggle('active', mode === 'video');
-      document.getElementById('tabGif').classList.toggle('active', mode === 'gif');
-      document.getElementById('tabMobil').classList.toggle('active', mode === 'mobil');
+      ['tabCarib', 'tabCaribGif', 'tabClassic', 'tabClassicGif'].forEach(id => {
+        document.getElementById(id).classList.remove('active');
+      });
 
       const v = document.getElementById('videoEl');
+      const vs = document.getElementById('videoSrc');
       const g = document.getElementById('gifEl');
+      const cap = document.getElementById('captionEl');
       const dl = document.getElementById('dlBtn');
       const op = document.getElementById('openBtn');
 
-      if (mode === 'video') {
-        v.classList.remove('hidden');
+      if (mode === 'carib') {
+        document.getElementById('tabCarib').classList.add('active');
         g.classList.add('hidden');
-        dl.href = 'Aliz_Mazsorett_Sztar_ZENEVEL_vegleges.mp4';
-        op.href = 'Aliz_Mazsorett_Sztar_ZENEVEL_vegleges.mp4';
-      } else {
+        v.classList.remove('hidden');
+        v.poster = 'Aliz_Karibi_Karneval_mobil.gif?v=1';
+        if (!vs.src.endsWith('Aliz_Karibi_Karneval_SHOW_vegleges.mp4')) {
+          vs.src = 'Aliz_Karibi_Karneval_SHOW_vegleges.mp4';
+          v.load();
+        }
+        cap.textContent = '🌴 4 jelenetes Karibi Karnevál Show – Steelpan & Szamba zenével (20 mp, HD)';
+        dl.href = 'Aliz_Karibi_Karneval_SHOW_vegleges.mp4';
+        op.href = 'Aliz_Karibi_Karneval_SHOW_vegleges.mp4';
+      } else if (mode === 'caribGif') {
+        document.getElementById('tabCaribGif').classList.add('active');
         v.pause();
         v.classList.add('hidden');
         g.classList.remove('hidden');
-        const src = mode === 'gif' ? 'Aliz_Mazsorett_Sztar.gif?v=3' : 'Aliz_Mazsorett_Sztar_mobil.gif?v=3';
-        g.src = src;
-        dl.href = mode === 'gif' ? 'Aliz_Mazsorett_Sztar.gif' : 'Aliz_Mazsorett_Sztar_mobil.gif';
-        op.href = dl.href;
+        g.src = 'Aliz_Karibi_Karneval_mobil.gif?v=1';
+        cap.textContent = '✨ Karibi Karnevál Show – animált GIF csúcspontokkal és tűzijátékkal';
+        dl.href = 'Aliz_Karibi_Karneval_mobil.gif';
+        op.href = 'Aliz_Karibi_Karneval_mobil.gif';
+      } else if (mode === 'classic') {
+        document.getElementById('tabClassic').classList.add('active');
+        g.classList.add('hidden');
+        v.classList.remove('hidden');
+        v.poster = 'Aliz_Mazsorett_Sztar.gif?v=3';
+        if (!vs.src.endsWith('Aliz_Mazsorett_Sztar_ZENEVEL_vegleges.mp4')) {
+          vs.src = 'Aliz_Mazsorett_Sztar_ZENEVEL_vegleges.mp4';
+          v.load();
+        }
+        cap.textContent = '🥁 Klasszikus Mazsorett Felvonulás – 100 BPM induló zenével (14,4 mp)';
+        dl.href = 'Aliz_Mazsorett_Sztar_ZENEVEL_vegleges.mp4';
+        op.href = 'Aliz_Mazsorett_Sztar_ZENEVEL_vegleges.mp4';
+      } else {
+        document.getElementById('tabClassicGif').classList.add('active');
+        v.pause();
+        v.classList.add('hidden');
+        g.classList.remove('hidden');
+        g.src = 'Aliz_Mazsorett_Sztar.gif?v=3';
+        cap.textContent = '📱 Klasszikus Mazsorett Sztár – animált GIF';
+        dl.href = 'Aliz_Mazsorett_Sztar.gif';
+        op.href = 'Aliz_Mazsorett_Sztar.gif';
       }
     }
   </script>
